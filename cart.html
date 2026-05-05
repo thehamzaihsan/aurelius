@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&amp;family=EB+Garamond:ital,wght@0,400;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#f9f9f9",
+                    "tertiary-container": "#1a1c1c",
+                    "on-error-container": "#93000a",
+                    "surface-variant": "#e2e2e2",
+                    "tertiary-fixed": "#e2e2e2",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed": "#241a00",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-container": "#838484",
+                    "surface-container-highest": "#e2e2e2",
+                    "inverse-primary": "#c6c6c6",
+                    "primary-container": "#1b1b1b",
+                    "on-secondary-fixed-variant": "#574500",
+                    "outline": "#7e7576",
+                    "surface-tint": "#5e5e5e",
+                    "error-container": "#ffdad6",
+                    "on-secondary-container": "#745c00",
+                    "primary-fixed-dim": "#c6c6c6",
+                    "primary-fixed": "#e2e2e2",
+                    "secondary-fixed": "#ffe088",
+                    "on-primary-fixed-variant": "#474747",
+                    "tertiary": "#000000",
+                    "inverse-surface": "#2f3131",
+                    "on-primary-fixed": "#1b1b1b",
+                    "secondary-container": "#fed65b",
+                    "secondary-fixed-dim": "#e9c349",
+                    "error": "#ba1a1a",
+                    "surface-dim": "#dadada",
+                    "surface-container": "#eeeeee",
+                    "surface-container-low": "#f3f3f3",
+                    "background": "#f9f9f9",
+                    "surface-container-high": "#e8e8e8",
+                    "on-background": "#1a1c1c",
+                    "outline-variant": "#cfc4c5",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-on-surface": "#f1f1f1",
+                    "on-primary-container": "#848484",
+                    "surface-bright": "#f9f9f9",
+                    "on-surface": "#1a1c1c",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "on-secondary": "#ffffff",
+                    "secondary": "#735c00",
+                    "primary": "#000000",
+                    "on-surface-variant": "#4c4546",
+                    "on-primary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-gap": "120px",
+                    "unit": "8px",
+                    "container-max": "1440px",
+                    "margin-edge": "64px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Manrope"],
+                    "display-xl": ["EB Garamond"],
+                    "label-sm": ["Manrope"],
+                    "body-md": ["Manrope"],
+                    "headline-md": ["EB Garamond"],
+                    "headline-lg": ["EB Garamond"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-xl": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f9f9f9;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-xl dark:bg-black/80 border-b border-neutral-100 dark:border-neutral-900">
+<div class="flex justify-between items-center px-4 sm:px-6 lg:px-16 py-4 sm:py-0 min-h-20 sm:min-h-24 w-full max-w-[1920px] mx-auto">
+<div class="flex items-center gap-6 sm:gap-10">
+<a class="text-2xl font-serif tracking-[0.25em] text-black dark:text-white" href="index.html">AURELIUS</a>
+<div class="hidden md:flex items-center gap-6 lg:gap-8">
+<a class="font-serif tracking-widest uppercase text-xs text-amber-600 dark:text-amber-500 border-b border-amber-600 pb-1 hover:text-amber-600 dark:hover:text-amber-500 transition-colors duration-500" href="collections.html">Collections</a>
+<a class="font-serif tracking-widest uppercase text-xs text-neutral-500 dark:text-neutral-400 hover:text-amber-600 dark:hover:text-amber-500 transition-colors duration-500" href="404.html">Bespoke</a>
+<a class="font-serif tracking-widest uppercase text-xs text-neutral-500 dark:text-neutral-400 hover:text-amber-600 dark:hover:text-amber-500 transition-colors duration-500" href="404.html">Journal</a>
+<a class="font-serif tracking-widest uppercase text-xs text-neutral-500 dark:text-neutral-400 hover:text-amber-600 dark:hover:text-amber-500 transition-colors duration-500" href="404.html">Heritage</a>
+</div>
+</div>
+<div class="flex items-center gap-4 sm:gap-6">
+<button class="material-symbols-outlined text-neutral-800 dark:text-neutral-200 hover:scale-110 transition-transform" data-icon="search">search</button>
+<button class="material-symbols-outlined text-neutral-800 dark:text-neutral-200 hover:scale-110 transition-transform" data-icon="person">person</button>
+<button class="material-symbols-outlined text-neutral-800 dark:text-neutral-200 hover:scale-110 transition-transform hover:text-amber-600" onclick="window.location.href='cart.html'" data-icon="shopping_bag">shopping_bag</button>
+</div>
+</div>
+</nav>
+<main class="pt-24 sm:pt-28 pb-section-gap max-w-7xl mx-auto px-4 sm:px-6 lg:px-margin-edge">
+<div class="mb-16">
+<h1 class="font-headline-lg text-headline-lg text-tertiary">Shopping Bag</h1>
+<p class="font-body-md text-neutral-500 mt-2">Refining your curation of timeless artifacts.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-gutter">
+<!-- Items Section -->
+<div class="col-span-1 lg:col-span-8 space-y-12">
+<!-- Cart Item 1 -->
+<div class="flex flex-col md:flex-row gap-6 sm:gap-8 md:gap-12 group">
+<div class="w-full md:w-64 aspect-[4/5] bg-surface-container overflow-hidden">
+<img alt="The Aurelius Signature Ring" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A high-end close-up photograph of a sculptural 18k yellow gold ring with a single bezel-set marquise diamond. The piece is resting on a textured cream ceramic surface under soft, directional sunlight that creates gentle shadows. The aesthetic is clean, minimalist, and exudes quiet luxury with a warm, golden color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHLTSCqXss9mKhl25jSFHRIfjhdjMN03uQTrtpCv_fq13Oz_M9yP1m4p9DsV-rsUeKhzfQivysagN2MBXPg6E0aYDuE-ihFuJ_g_8V1Qh0L-gsgs91qXweJtcxAOpQchkBPnmCPZU4GiRzbE7egle5473JEXjjz8-4d5PfflrCxXsQz7X30SXu_SaLQgBrLufKa5TkjwMV8sLGLEu-P6FhmhMR5HWL3g_LZnjV_IvVRJBt_Da-Mne5uhjgT_umRkdc5WbRo9FCNzU"/>
+</div>
+<div class="flex-1 flex flex-col justify-between py-2">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline-md text-headline-md">Signature Sculpted Ring</h3>
+<p class="font-label-sm text-label-sm text-tertiary">$4,250</p>
+</div>
+<p class="font-body-md text-neutral-400 mt-1 italic">18k Yellow Gold, VVS1 Diamond</p>
+</div>
+<div class="flex items-center gap-12 mt-8">
+<div class="flex items-center border border-neutral-200 px-4 py-2">
+<button class="text-neutral-400 hover:text-black p-1 transition-colors"><span class="material-symbols-outlined text-sm" data-icon="remove">remove</span></button>
+<span class="mx-6 font-label-sm w-4 text-center">01</span>
+<button class="text-neutral-400 hover:text-black p-1 transition-colors"><span class="material-symbols-outlined text-sm" data-icon="add">add</span></button>
+</div>
+<button class="font-label-sm text-neutral-400 hover:text-red-800 transition-colors underline underline-offset-8">Remove</button>
+</div>
+</div>
+</div>
+<div class="h-px bg-neutral-200 w-full"></div>
+<!-- Cart Item 2 -->
+<div class="flex flex-col md:flex-row gap-12 group">
+<div class="w-full md:w-64 aspect-[4/5] bg-surface-container overflow-hidden">
+<img alt="Celestial Link Pendant" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="An editorial shot of a delicate thin gold chain necklace with a small geometric pendant. The necklace is draped over a smooth, white marble plinth. The lighting is bright and ethereal, highlighting the fine craftsmanship and shimmering metal. The scene is incredibly minimalist, emphasizing elegance and high-end artisanal quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC82lbM9MHfvT4XCGtuJjBqHdFq6pF3wWlLcC0DBAgWC7S-U7xeICHwo_ZnOol1_eDCRfLEpraMHeEKlps4pTovylGhKA_ypo0ByUVmgREca6BDiZqyd3LfM9g6IAz5hJsnd99X97ES1a5b6vKjVOcDrg9sBv9eFVAjOcQks4unZ2kWKy9bAPHRmLihSj35azZTozGtLe-RGeoGpY229b-PA-ZVDuKJOHqO5i4210mRfh9F0Etkr-adT9scY3LvzrYU_Hhj6rinhWo"/>
+</div>
+<div class="flex-1 flex flex-col justify-between py-2">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline-md text-headline-md">Celestial Link Pendant</h3>
+<p class="font-label-sm text-label-sm text-tertiary">$2,100</p>
+</div>
+<p class="font-body-md text-neutral-400 mt-1 italic">Recycled 18k Rose Gold, 18-inch cable chain</p>
+</div>
+<div class="flex items-center gap-12 mt-8">
+<div class="flex items-center border border-neutral-200 px-4 py-2">
+<button class="text-neutral-400 hover:text-black p-1 transition-colors"><span class="material-symbols-outlined text-sm" data-icon="remove">remove</span></button>
+<span class="mx-6 font-label-sm w-4 text-center">01</span>
+<button class="text-neutral-400 hover:text-black p-1 transition-colors"><span class="material-symbols-outlined text-sm" data-icon="add">add</span></button>
+</div>
+<button class="font-label-sm text-neutral-400 hover:text-red-800 transition-colors underline underline-offset-8">Remove</button>
+</div>
+</div>
+</div>
+<!-- Gift Note -->
+<div class="mt-16 pt-12 border-t border-neutral-100">
+<label class="block font-headline-md text-headline-md mb-6 italic">Add a Gift Message</label>
+<textarea class="w-full bg-transparent border-b border-black focus:ring-0 focus:border-amber-600 font-serif italic text-lg py-4 placeholder:text-neutral-300 transition-colors" placeholder="Write a personal note..." rows="1"></textarea>
+<p class="font-label-sm text-neutral-400 mt-4 uppercase tracking-[0.2em] text-[10px]">Your message will be hand-scribed on our signature cardstock.</p>
+</div>
+</div>
+<!-- Summary Section -->
+<div class="col-span-1 lg:col-span-4 mt-12 lg:mt-0">
+<div class="bg-white p-6 sm:p-8 lg:p-12 lg:sticky lg:top-40 border border-neutral-100 shadow-2xl shadow-black/[0.02]">
+<h2 class="font-label-sm uppercase tracking-[0.2em] mb-12 border-b border-neutral-100 pb-4">Order Summary</h2>
+<div class="space-y-6">
+<div class="flex justify-between font-body-md">
+<span class="text-neutral-500">Subtotal</span>
+<span>$6,350.00</span>
+</div>
+<div class="flex justify-between font-body-md">
+<span class="text-neutral-500">Shipping</span>
+<span class="text-amber-600 font-medium">Complimentary</span>
+</div>
+<div class="flex justify-between font-body-md">
+<span class="text-neutral-500">Estimated Tax</span>
+<span>$508.00</span>
+</div>
+<div class="pt-8 mt-4 border-t border-neutral-100 flex justify-between items-end">
+<div>
+<p class="font-label-sm uppercase text-[10px] tracking-[0.2em] text-neutral-400">Total Due</p>
+<p class="font-headline-md text-headline-md">$6,858.00</p>
+</div>
+</div>
+</div>
+<div class="mt-12 space-y-4">
+<a href="404.html" class="block w-full bg-[#D4AF37] text-white py-6 font-label-sm uppercase tracking-[0.3em] rounded-full hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 shadow-xl shadow-amber-600/10 text-center">
+                            Proceed to Checkout
+                        </a>
+<a href="collections.html" class="block w-full bg-white border border-black py-6 font-label-sm uppercase tracking-[0.3em] hover:bg-neutral-50 transition-colors text-center">
+                            Continue Shopping
+                        </a>
+</div>
+<div class="mt-12 space-y-6 pt-8 border-t border-neutral-50">
+<div class="flex items-center gap-4 text-neutral-400">
+<span class="material-symbols-outlined text-sm" data-icon="local_shipping">local_shipping</span>
+<span class="font-label-sm text-[10px]">Fully Insured White-Glove Delivery</span>
+</div>
+<div class="flex items-center gap-4 text-neutral-400">
+<span class="material-symbols-outlined text-sm" data-icon="verified">verified</span>
+<span class="font-label-sm text-[10px]">Certificate of Authenticity Included</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-20 mt-32 border-t border-neutral-100 bg-white">
+<div class="flex flex-col items-center gap-8 w-full px-4 sm:px-6 lg:px-8">
+<div class="text-lg font-serif tracking-widest text-black">AURELIUS</div>
+<div class="flex flex-wrap justify-center gap-6 sm:gap-12 px-2 text-center">
+<a class="font-serif text-[10px] tracking-widest uppercase text-neutral-400 hover:text-amber-600 transition-colors" href="404.html">Shipping &amp; Returns</a>
+<a class="font-serif text-[10px] tracking-widest uppercase text-neutral-400 hover:text-amber-600 transition-colors" href="404.html">Jewelry Care</a>
+<a class="font-serif text-[10px] tracking-widest uppercase text-neutral-400 hover:text-amber-600 transition-colors" href="404.html">Privacy Policy</a>
+<a class="font-serif text-[10px] tracking-widest uppercase text-neutral-400 hover:text-amber-600 transition-colors" href="404.html">Contact Us</a>
+</div>
+<p class="font-serif text-[10px] tracking-widest uppercase text-neutral-400 mt-8">
+                © 2024 Aurelius Fine Jewelry. Artisanal Craftsmanship.
+            </p>
+</div>
+</footer>
+<!-- Side Filter (Hidden by default, used for interaction reference) -->
+<aside class="fixed right-0 top-0 h-full w-80 bg-neutral-50 border-l border-neutral-200 flex flex-col py-12 px-6 translate-x-full transition-transform duration-500 ease-out z-[100]" id="filter-sidebar">
+<div class="flex justify-between items-center mb-12">
+<div>
+<h2 class="font-serif italic text-lg text-black">Filter &amp; Refine</h2>
+<p class="font-serif text-sm tracking-tight text-neutral-400">Curate your selection</p>
+</div>
+<button class="material-symbols-outlined" data-icon="close">close</button>
+</div>
+<div class="flex-1 space-y-8">
+<div class="border-b border-neutral-200 pb-6">
+<div class="flex items-center gap-4 text-amber-600 font-medium">
+<span class="material-symbols-outlined" data-icon="category">category</span>
+<span class="font-serif text-sm">Category</span>
+</div>
+</div>
+<div class="pb-6">
+<div class="flex items-center gap-4 text-neutral-400">
+<span class="material-symbols-outlined" data-icon="diamond">diamond</span>
+<span class="font-serif text-sm">Metal</span>
+</div>
+</div>
+</div>
+<button class="w-full bg-amber-600 text-white py-4 font-serif uppercase tracking-widest text-xs mt-auto">
+            Apply Filters
+        </button>
+</aside>
+</body></html>

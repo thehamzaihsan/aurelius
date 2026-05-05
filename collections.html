@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&amp;family=EB+Garamond:ital,wght@0,400;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#f9f9f9",
+                        "tertiary-container": "#1a1c1c",
+                        "on-error-container": "#93000a",
+                        "surface-variant": "#e2e2e2",
+                        "tertiary-fixed": "#e2e2e2",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed": "#241a00",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#838484",
+                        "surface-container-highest": "#e2e2e2",
+                        "inverse-primary": "#c6c6c6",
+                        "primary-container": "#1b1b1b",
+                        "on-secondary-fixed-variant": "#574500",
+                        "outline": "#7e7576",
+                        "surface-tint": "#5e5e5e",
+                        "error-container": "#ffdad6",
+                        "on-secondary-container": "#745c00",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "primary-fixed": "#e2e2e2",
+                        "secondary-fixed": "#ffe088",
+                        "on-primary-fixed-variant": "#474747",
+                        "tertiary": "#000000",
+                        "inverse-surface": "#2f3131",
+                        "on-primary-fixed": "#1b1b1b",
+                        "secondary-container": "#fed65b",
+                        "secondary-fixed-dim": "#e9c349",
+                        "error": "#ba1a1a",
+                        "surface-dim": "#dadada",
+                        "surface-container": "#eeeeee",
+                        "surface-container-low": "#f3f3f3",
+                        "background": "#f9f9f9",
+                        "surface-container-high": "#e8e8e8",
+                        "on-background": "#1a1c1c",
+                        "outline-variant": "#cfc4c5",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-primary-container": "#848484",
+                        "surface-bright": "#f9f9f9",
+                        "on-surface": "#1a1c1c",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "on-secondary": "#ffffff",
+                        "secondary": "#735c00",
+                        "primary": "#000000",
+                        "on-surface-variant": "#4c4546",
+                        "on-primary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section-gap": "120px",
+                        "unit": "8px",
+                        "container-max": "1440px",
+                        "margin-edge": "64px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Manrope"],
+                        "display-xl": ["EB Garamond"],
+                        "label-sm": ["Manrope"],
+                        "body-md": ["Manrope"],
+                        "headline-md": ["EB Garamond"],
+                        "headline-lg": ["EB Garamond"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "display-xl": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                        "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            font-size: 20px;
+        }
+        .product-card-hover .quick-view {
+            opacity: 0;
+            transform: translateY(10px);
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .product-card-hover:hover .quick-view {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-secondary-fixed/30">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-xl dark:bg-black/80 border-b border-neutral-100 dark:border-neutral-900">
+<div class="flex justify-between items-center px-4 sm:px-6 lg:px-16 py-4 sm:py-0 min-h-20 sm:min-h-24 w-full max-w-[1920px] mx-auto">
+<div class="flex items-center gap-6 sm:gap-10">
+<a class="text-2xl font-serif tracking-[0.25em] text-black dark:text-white" href="index.html">AURELIUS</a>
+<div class="hidden md:flex items-center gap-6 lg:gap-8">
+<a class="font-serif tracking-widest uppercase text-xs text-amber-600 dark:text-amber-500 border-b border-amber-600 pb-1 hover:text-amber-600 dark:hover:text-amber-500 transition-colors duration-500" href="collections.html">Collections</a>
+<a class="font-serif tracking-widest uppercase text-xs text-neutral-500 dark:text-neutral-400 hover:text-amber-600 dark:hover:text-amber-500 transition-colors duration-500" href="404.html">Bespoke</a>
+<a class="font-serif tracking-widest uppercase text-xs text-neutral-500 dark:text-neutral-400 hover:text-amber-600 dark:hover:text-amber-500 transition-colors duration-500" href="404.html">Journal</a>
+<a class="font-serif tracking-widest uppercase text-xs text-neutral-500 dark:text-neutral-400 hover:text-amber-600 dark:hover:text-amber-500 transition-colors duration-500" href="404.html">Heritage</a>
+</div>
+</div>
+<div class="flex items-center gap-4 sm:gap-6">
+<button class="material-symbols-outlined text-neutral-800 dark:text-neutral-200 hover:scale-110 transition-transform" data-icon="search">search</button>
+<button class="material-symbols-outlined text-neutral-800 dark:text-neutral-200 hover:scale-110 transition-transform" data-icon="person">person</button>
+<button class="material-symbols-outlined text-neutral-800 dark:text-neutral-200 hover:scale-110 transition-transform hover:text-amber-600" onclick="window.location.href='cart.html'" data-icon="shopping_bag">shopping_bag</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Layout -->
+<main class="pt-24 sm:pt-28 pb-20 px-4 sm:px-6 lg:px-16 max-w-[1920px] mx-auto flex flex-col lg:flex-row gap-8 lg:gap-12">
+<!-- Sidebar Filters -->
+<aside class="hidden lg:flex flex-col w-72 shrink-0 h-[calc(100vh-160px)] sticky top-32 overflow-y-auto hide-scrollbar">
+<div class="mb-10">
+<h2 class="font-headline-md text-primary mb-2">Filter &amp; Refine</h2>
+<p class="font-label-sm text-on-surface-variant uppercase tracking-widest">Curate your selection</p>
+</div>
+<div class="space-y-12">
+<!-- Category Section -->
+<div>
+<div class="flex items-center gap-2 mb-6 text-secondary">
+<span class="material-symbols-outlined" data-icon="category">category</span>
+<h3 class="font-label-sm uppercase tracking-widest">Category</h3>
+</div>
+<div class="flex flex-col gap-4">
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-4 h-4 rounded-none border-neutral-300 focus:ring-secondary text-secondary" type="checkbox"/>
+<span class="font-body-md group-hover:text-secondary transition-colors">Earrings</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-4 h-4 rounded-none border-neutral-300 focus:ring-secondary text-secondary" type="checkbox"/>
+<span class="font-body-md group-hover:text-secondary transition-colors">Rings</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-4 h-4 rounded-none border-neutral-300 focus:ring-secondary text-secondary" type="checkbox"/>
+<span class="font-body-md group-hover:text-secondary transition-colors">Necklaces</span>
+</label>
+</div>
+</div>
+<!-- Metal Section -->
+<div>
+<div class="flex items-center gap-2 mb-6 text-secondary">
+<span class="material-symbols-outlined" data-icon="diamond">diamond</span>
+<h3 class="font-label-sm uppercase tracking-widest">Metal</h3>
+</div>
+<div class="flex flex-col gap-4">
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-4 h-4 border-neutral-300 focus:ring-secondary text-secondary" name="metal" type="radio"/>
+<span class="font-body-md group-hover:text-secondary transition-colors">18k Yellow Gold</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-4 h-4 border-neutral-300 focus:ring-secondary text-secondary" name="metal" type="radio"/>
+<span class="font-body-md group-hover:text-secondary transition-colors">925 Sterling Silver</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-4 h-4 border-neutral-300 focus:ring-secondary text-secondary" name="metal" type="radio"/>
+<span class="font-body-md group-hover:text-secondary transition-colors">14k Rose Gold</span>
+</label>
+</div>
+</div>
+<!-- Price Range -->
+<div>
+<div class="flex items-center gap-2 mb-6 text-secondary">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+<h3 class="font-label-sm uppercase tracking-widest">Price Range</h3>
+</div>
+<div class="px-2">
+<input class="w-full h-px bg-neutral-200 appearance-none accent-secondary cursor-pointer" max="10000" min="500" step="100" type="range"/>
+<div class="flex justify-between mt-4 font-label-sm text-on-surface-variant">
+<span>$500</span>
+<span>$10,000+</span>
+</div>
+</div>
+</div>
+</div>
+<button class="mt-12 w-full py-4 bg-primary text-on-primary font-label-sm uppercase tracking-[0.2em] hover:bg-neutral-800 transition-all active:scale-[0.98]">
+                Apply Filters
+            </button>
+</aside>
+<!-- Product Grid -->
+<section class="flex-1">
+<div class="flex flex-col sm:flex-row sm:justify-between sm:items-end gap-6 mb-12">
+<div>
+<h1 class="font-headline-lg text-primary">All Collections</h1>
+<p class="font-body-md text-on-surface-variant mt-2">Discover 42 meticulously handcrafted pieces.</p>
+</div>
+<div class="flex items-center gap-4">
+<span class="font-label-sm uppercase tracking-widest text-neutral-400">Sort by</span>
+<select class="bg-transparent border-none font-body-md focus:ring-0 cursor-pointer text-primary">
+<option>Newest Arrivals</option>
+<option>Price: Low to High</option>
+<option>Price: High to Low</option>
+<option>Curated Choice</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-x-gutter gap-y-16">
+<!-- Product Card 1 -->
+<div class="group product-card-hover flex flex-col cursor-pointer">
+<div class="relative aspect-[4/5] bg-surface overflow-hidden rounded-xl shadow-2xl shadow-black/[0.03]">
+<img alt="Gold Diamond Ring" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="A macro shot of a delicate 18k yellow gold ring featuring a central clear diamond surrounded by small sapphires. The jewelry rests on a smooth, pale grey marble surface under soft, diffuse natural light. The overall aesthetic is one of quiet luxury, minimalism, and high-end craftsmanship with a clean white and soft neutral color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGTl3zaYq-otHQJXS8jTjaIwk9dpphOU3kaXdigq6dQzFBW8GRPBkr_rII7gPprTnB8v4KgAL2egmjLcuWHIsuDtxn09rtgM9SAmbUAQI51THdO0EEhBWLyKy4aRWorT3W4I5J-0OLicAAMAva2SPO9i6tXkoXxI5WiZECKpCF0uNQmnJHIM3U2BiByQZEltzWPSYdj178WtaVRogpaUy5LIjxaQXrxtZOSSwek_Ii42axWtMC2zI2frkgaUvA9Sy-q8F_7UB-wkU"/>
+<div class="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+<div class="absolute bottom-6 left-0 right-0 px-6 flex justify-center quick-view">
+<button onclick="window.location.href='product.html'" class="w-full py-3 bg-secondary-container text-primary font-label-sm uppercase tracking-widest rounded-full shadow-lg hover:bg-secondary-fixed transition-colors">
+                                Quick View
+                            </button>
+</div>
+</div>
+<div class="mt-6 text-center">
+<a href="product.html" class="font-body-md text-primary group-hover:text-secondary transition-colors duration-300 cursor-pointer">Celestial Horizon Ring</a>
+<p class="font-label-sm text-secondary mt-1">$2,450</p>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group product-card-hover flex flex-col cursor-pointer">
+<div class="relative aspect-[4/5] bg-surface overflow-hidden rounded-xl shadow-2xl shadow-black/[0.03]">
+<img alt="Gold Drop Earrings" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="Close-up of minimalist gold drop earrings suspended in front of a textured, cream-colored plaster wall. The lighting is warm and directional, creating soft shadows that emphasize the organic, hand-sculpted gold shapes. The scene evokes high-end editorial photography for a boutique jewelry brand focusing on modern elegance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3l1kQQt6ht0qJg3Ac_Xdiaz9bf4wOxp4AppLTt8ThaFc15_QB0zX8fP4iNeNXnaMW4iXUYV4NPOaTIVqdk-myqOafLQxDBod3MDBFUYNabp1yOz8lJXMmmj4E1KTyMRwfDt7EFE3uGhxvzuDa1s4CFiMSuneZQnBvRTN6jPbS6NChONehrWW5DM1b8h2UUbAN49o-9AaPdWphM3AoiU7b29A528UenfNuHMkxKMflFQ9IZCWmzI3sZxe828yP6w73g870bInnlKI"/>
+<div class="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+<div class="absolute bottom-6 left-0 right-0 px-6 flex justify-center quick-view">
+<button onclick="window.location.href='product.html'" class="w-full py-3 bg-secondary-container text-primary font-label-sm uppercase tracking-widest rounded-full shadow-lg hover:bg-secondary-fixed transition-colors">
+                                Quick View
+                            </button>
+</div>
+</div>
+<div class="mt-6 text-center">
+<a href="product.html" class="font-body-md text-primary group-hover:text-secondary transition-colors duration-300 cursor-pointer">Luminous Drop Earrings</a>
+<p class="font-label-sm text-secondary mt-1">$1,800</p>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group product-card-hover flex flex-col cursor-pointer">
+<div class="relative aspect-[4/5] bg-surface overflow-hidden rounded-xl shadow-2xl shadow-black/[0.03]">
+<img alt="Silver Necklace" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="A sleek sterling silver necklace with a geometric pendant displayed on a minimalist wooden stand. The background is a soft, out-of-focus studio setting with cool neutral tones and subtle highlights. The design reflects a modern architectural aesthetic, emphasizing precise lines and refined metallic textures in a professional luxury UI context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhsutGbKChuB89GU4_Cp0Z3kILWnmUrv8OsO2YWhAaZ-GNxWYyLZ3gsacWizrYV42kYqsYOjjPvyG2GZKkrt8BhTFU83cNmnVLXFCXyx10RvYD-Izr8OlCSZRCByrY5qvkGFU8Mj-Y33lvZpzXvZHeHFr6NM2LxQs_ZMVjAkLAz1V3nJyHacBWKMfI8duYDgvdL9UOjEXR7kRoSqmz8gQ9qXvSbArQhSwxCSCBVWP4jvQyTRowQ8G4wfrtHpvUlaEmUFgR_VK06Es"/>
+<div class="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+<div class="absolute bottom-6 left-0 right-0 px-6 flex justify-center quick-view">
+<button onclick="window.location.href='product.html'" class="w-full py-3 bg-secondary-container text-primary font-label-sm uppercase tracking-widest rounded-full shadow-lg hover:bg-secondary-fixed transition-colors">
+                                Quick View
+                            </button>
+</div>
+</div>
+<div class="mt-6 text-center">
+<a href="product.html" class="font-body-md text-primary group-hover:text-secondary transition-colors duration-300 cursor-pointer">Aurelius Link Pendant</a>
+<p class="font-label-sm text-secondary mt-1">$950</p>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="group product-card-hover flex flex-col cursor-pointer">
+<div class="relative aspect-[4/5] bg-surface overflow-hidden rounded-xl shadow-2xl shadow-black/[0.03]">
+<img alt="Rose Gold Rings" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="A pair of intricate rose gold wedding bands stacked together on a soft silk ribbon. The lighting is ethereal and romantic, with warm golden hues illuminating the fine textures of the metal. The photograph uses a shallow depth of field to create a dreamlike atmosphere, perfectly suited for an exclusive artisanal jewelry catalog." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrDqjKdNkVjfN3ONmvhXmowQb1FgAsEFbg5Vo9fuIHey99erQBcg8vMqXneylrjvfdVcz_lghNgrQSxATu9L5Dcu8iYmhLORAIBpHxaLp6rsdfmZPHi821Fr21eJZXh7bFas5aBzIqX5NiA1yhFTmo2VkwdZMYjyLJN7YZ4PDwj8RBezGkGnh9CGddseBp7oQ6avRkx8j7_0cQ-HoLrJFq6cOfw7gJEOywf-rQMaD4o84NGL5gmGCsRpMPcz66WeuGtFSOTaoVrx4"/>
+<div class="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+<div class="absolute bottom-6 left-0 right-0 px-6 flex justify-center quick-view">
+<button onclick="window.location.href='product.html'" class="w-full py-3 bg-secondary-container text-primary font-label-sm uppercase tracking-widest rounded-full shadow-lg hover:bg-secondary-fixed transition-colors">
+                                Quick View
+                            </button>
+</div>
+</div>
+<div class="mt-6 text-center">
+<a href="product.html" class="font-body-md text-primary group-hover:text-secondary transition-colors duration-300 cursor-pointer">Eternal Rose Bands</a>
+<p class="font-label-sm text-secondary mt-1">$3,200</p>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="group product-card-hover flex flex-col cursor-pointer">
+<div class="relative aspect-[4/5] bg-surface overflow-hidden rounded-xl shadow-2xl shadow-black/[0.03]">
+<img alt="Gold Bracelet" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="A wide gold cuff bracelet featuring etched floral patterns, worn on a model's wrist against a soft-focus beige linen background. The style is classic and sophisticated, highlighting the rich warmth of the yellow gold. The image composition follows a rule-of-thirds layout, creating a balanced and high-end visual narrative for jewelry retail." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDERPdY7DB2H4CYJCdB72poV30E1FeG4q7NC5JgcidZIhz7fRt-j4efZdFbbsWIFDDW1gBsCFsRRPYiEh8jBIm0N1s2Ex5vqlfuc4qlc72D7yPQYu5HlXGB60rvgBTlQYwfAxxi2TaW0c0HLQ0ZZFZC6UN1Bn_BDuRFyxr-PwwMtXxEoXguPszqIRegYoz58SDfvZswM7ICHu4qy-5hZlYMcyRnQI4xJUkt9zMJr7JxsceZsgeuxzHnh39WS15zST93CFdRm4GGHWc"/>
+<div class="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+<div class="absolute bottom-6 left-0 right-0 px-6 flex justify-center quick-view">
+<button onclick="window.location.href='product.html'" class="w-full py-3 bg-secondary-container text-primary font-label-sm uppercase tracking-widest rounded-full shadow-lg hover:bg-secondary-fixed transition-colors">
+                                Quick View
+                            </button>
+</div>
+</div>
+<div class="mt-6 text-center">
+<a href="product.html" class="font-body-md text-primary group-hover:text-secondary transition-colors duration-300 cursor-pointer">Heritage Etched Cuff</a>
+<p class="font-label-sm text-secondary mt-1">$4,100</p>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="group product-card-hover flex flex-col cursor-pointer">
+<div class="relative aspect-[4/5] bg-surface overflow-hidden rounded-xl shadow-2xl shadow-black/[0.03]">
+<img alt="Pearl Studs" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="Dainty gold stud earrings with tiny pearl accents arranged on a clean white surface with sharp, artistic shadows. The scene is bright and high-key, emphasizing purity and modern elegance. The visual style is rooted in soft-minimalism, focusing on the refined details of the jewelry pieces in a gallery-like presentation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCINDtQla8l0YQOcmo_OzAXsEDB3LwR5MyWu-g2qBxqSER_zKdf1uTo3c8AmNs3VSMnrY92HGZsPIp8-4QViCTSufRxghXxeWYYJamKViudAnNfZNB1DwSP1G9Nxv4ZOuTovy9Ym95x7-8LKFzQEikHJbgFS_i6L_QrP03qLaBuy11RHVO4c94XsdKT2RyAWTzxfVgZGBiiDCIEALR3nQOvjVSEniaJOffRnb1Y4kzQA9a6HnzMRg6P8Fio1vHfw17eiqq0d7V0tbo"/>
+<div class="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+<div class="absolute bottom-6 left-0 right-0 px-6 flex justify-center quick-view">
+<button onclick="window.location.href='product.html'" class="w-full py-3 bg-secondary-container text-primary font-label-sm uppercase tracking-widest rounded-full shadow-lg hover:bg-secondary-fixed transition-colors">
+                                Quick View
+                            </button>
+</div>
+</div>
+<div class="mt-6 text-center">
+<a href="product.html" class="font-body-md text-primary group-hover:text-secondary transition-colors duration-300 cursor-pointer">Petite Pearl Studs</a>
+<p class="font-label-sm text-secondary mt-1">$650</p>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="mt-32 flex flex-col sm:flex-row justify-center items-center gap-6 sm:gap-12 text-center">
+<button class="flex items-center gap-2 font-label-sm uppercase tracking-widest text-neutral-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+                    Previous
+                </button>
+<div class="flex gap-8">
+<span class="font-label-sm text-primary border-b border-primary pb-1">01</span>
+<span class="font-label-sm text-neutral-400 hover:text-primary cursor-pointer transition-colors">02</span>
+<span class="font-label-sm text-neutral-400 hover:text-primary cursor-pointer transition-colors">03</span>
+<span class="font-label-sm text-neutral-400 hover:text-primary cursor-pointer transition-colors">04</span>
+</div>
+<button class="flex items-center gap-2 font-label-sm uppercase tracking-widest text-primary hover:text-secondary transition-colors">
+                    Next
+                    <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-20 mt-32 bg-white dark:bg-black border-t border-neutral-100 dark:border-neutral-900">
+<div class="flex flex-col items-center gap-8 w-full px-4 sm:px-6 lg:px-8">
+<div class="text-lg font-serif tracking-widest text-black dark:text-white">AURELIUS</div>
+<div class="flex flex-wrap justify-center gap-6 sm:gap-10 px-2 text-center">
+<a class="font-serif text-[10px] tracking-widest uppercase text-neutral-400 dark:text-neutral-600 hover:text-amber-600 transition-colors" href="404.html">Shipping &amp; Returns</a>
+<a class="font-serif text-[10px] tracking-widest uppercase text-neutral-400 dark:text-neutral-600 hover:text-amber-600 transition-colors" href="404.html">Jewelry Care</a>
+<a class="font-serif text-[10px] tracking-widest uppercase text-neutral-400 dark:text-neutral-600 hover:text-amber-600 transition-colors" href="404.html">Privacy Policy</a>
+<a class="font-serif text-[10px] tracking-widest uppercase text-neutral-400 dark:text-neutral-600 hover:text-amber-600 transition-colors" href="404.html">Contact Us</a>
+</div>
+<p class="font-serif text-[10px] tracking-widest uppercase text-neutral-400 dark:text-neutral-600 mt-4">
+                © 2024 Aurelius Fine Jewelry. Artisanal Craftsmanship.
+            </p>
+</div>
+</footer>
+</body></html>

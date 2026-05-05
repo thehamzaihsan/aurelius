@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&amp;family=EB+Garamond:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            font-size: 20px;
+        }
+        body {
+            background-color: #f9f9f9;
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#f9f9f9",
+                    "tertiary-container": "#1a1c1c",
+                    "on-error-container": "#93000a",
+                    "surface-variant": "#e2e2e2",
+                    "tertiary-fixed": "#e2e2e2",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed": "#241a00",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-container": "#838484",
+                    "surface-container-highest": "#e2e2e2",
+                    "inverse-primary": "#c6c6c6",
+                    "primary-container": "#1b1b1b",
+                    "on-secondary-fixed-variant": "#574500",
+                    "outline": "#7e7576",
+                    "surface-tint": "#5e5e5e",
+                    "error-container": "#ffdad6",
+                    "on-secondary-container": "#745c00",
+                    "primary-fixed-dim": "#c6c6c6",
+                    "primary-fixed": "#e2e2e2",
+                    "secondary-fixed": "#ffe088",
+                    "on-primary-fixed-variant": "#474747",
+                    "tertiary": "#000000",
+                    "inverse-surface": "#2f3131",
+                    "on-primary-fixed": "#1b1b1b",
+                    "secondary-container": "#fed65b",
+                    "secondary-fixed-dim": "#e9c349",
+                    "error": "#ba1a1a",
+                    "surface-dim": "#dadada",
+                    "surface-container": "#eeeeee",
+                    "surface-container-low": "#f3f3f3",
+                    "background": "#f9f9f9",
+                    "surface-container-high": "#e8e8e8",
+                    "on-background": "#1a1c1c",
+                    "outline-variant": "#cfc4c5",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-on-surface": "#f1f1f1",
+                    "on-primary-container": "#848484",
+                    "surface-bright": "#f9f9f9",
+                    "on-surface": "#1a1c1c",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "on-secondary": "#ffffff",
+                    "secondary": "#735c00",
+                    "primary": "#000000",
+                    "on-surface-variant": "#4c4546",
+                    "on-primary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-gap": "120px",
+                    "unit": "8px",
+                    "container-max": "1440px",
+                    "margin-edge": "64px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Manrope"],
+                    "display-xl": ["EB Garamond"],
+                    "label-sm": ["Manrope"],
+                    "body-md": ["Manrope"],
+                    "headline-md": ["EB Garamond"],
+                    "headline-lg": ["EB Garamond"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-xl": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="font-body-md text-on-background selection:bg-secondary-fixed">
+<nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-xl dark:bg-black/80 border-b border-neutral-100 dark:border-neutral-900">
+<div class="flex justify-between items-center px-4 sm:px-6 lg:px-16 py-4 sm:py-0 min-h-20 sm:min-h-24 w-full max-w-[1920px] mx-auto">
+<div class="flex items-center gap-6 sm:gap-10">
+<a class="text-2xl font-serif tracking-[0.25em] text-black dark:text-white" href="index.html">AURELIUS</a>
+<div class="hidden md:flex items-center gap-6 lg:gap-8">
+<a class="font-serif tracking-widest uppercase text-xs text-amber-600 dark:text-amber-500 border-b border-amber-600 pb-1 hover:text-amber-600 dark:hover:text-amber-500 transition-colors duration-500" href="collections.html">Collections</a>
+<a class="font-serif tracking-widest uppercase text-xs text-neutral-500 dark:text-neutral-400 hover:text-amber-600 dark:hover:text-amber-500 transition-colors duration-500" href="404.html">Bespoke</a>
+<a class="font-serif tracking-widest uppercase text-xs text-neutral-500 dark:text-neutral-400 hover:text-amber-600 dark:hover:text-amber-500 transition-colors duration-500" href="404.html">Journal</a>
+<a class="font-serif tracking-widest uppercase text-xs text-neutral-500 dark:text-neutral-400 hover:text-amber-600 dark:hover:text-amber-500 transition-colors duration-500" href="404.html">Heritage</a>
+</div>
+</div>
+<div class="flex items-center gap-4 sm:gap-6">
+<button class="material-symbols-outlined text-neutral-800 dark:text-neutral-200 hover:scale-110 transition-transform" data-icon="search">search</button>
+<button class="material-symbols-outlined text-neutral-800 dark:text-neutral-200 hover:scale-110 transition-transform" data-icon="person">person</button>
+<button class="material-symbols-outlined text-neutral-800 dark:text-neutral-200 hover:scale-110 transition-transform hover:text-amber-600" onclick="window.location.href='cart.html'" data-icon="shopping_bag">shopping_bag</button>
+</div>
+</div>
+</nav>
+<main class="pt-24 sm:pt-28 pb-16 sm:pb-24 px-4 sm:px-6 lg:px-16 max-w-[1920px] mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-gutter">
+<!-- Left: Hero Image Gallery -->
+<div class="col-span-1 lg:col-span-7 flex flex-col gap-3 sm:gap-unit">
+<a href="collections.html" class="bg-surface-container-low overflow-hidden aspect-[4/5] block">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" data-alt="A macro close-up photograph of a sculptural 18k yellow gold ring resting on a smooth, matte white stone. The lighting is ethereal and soft, characteristic of high-end editorial jewelry photography, creating gentle highlights on the polished gold surface. The background is a clean, minimalist off-white gradient, emphasizing the quiet luxury and artisanal craftsmanship of the piece. The overall mood is sophisticated, calm, and exclusive." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8SRmV5cFII4mj8igii2zSOXPLg86QSEH8qSk2FMjdyQ76gc4UMFkTste4QLiO24II-ySqicFG1BIBRdl3TEaEuhwqwcQqt42EsurqyPTgKldGw2iHeFK3sNRRDm3iPZYydAo4C1iXV30DrC6Yju_pulBQ5vPIROo8MMe9nzHS0ZuPM4qJGYApcOFgNugLnlHY-60Sk9cfXK3pcB-GGp7pryYchxllu8_ApHKf6CIHfg_fegG-lzwWGPYuQe3ZQsh9Mh8e3CO5iRU"/>
+</a>
+<div class="grid grid-cols-2 gap-unit">
+<a href="collections.html" class="bg-surface-container-low overflow-hidden aspect-square block">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" data-alt="An atmospheric detail shot of a gold ring being worn by a hand with manicured nails, draped in soft silk fabric. The lighting is warm and directional, casting long, elegant shadows and highlighting the texture of both the metal and the cloth. The color palette is restricted to warm golds, creams, and deep shadows, maintaining a minimalist luxury aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDL9cCfHF0cEq0Y0krO28UewyJ8V05sAF_eeC53ExsetHEdF3yyQ-O23HCfg8QOZZYdaquO3HbDNodfR_8fdhSrx603KxUFd-qjF3NjX-FywX03BIUgMgX_gAEzYX0Jdg-An5Pg1AByX17ExKzyUtfkub5cJYnt41-BgjxpIgJJ5VF9ARutNQ2hOxXLM2ZxWqPbZ_SBF9IcKRgn9CP80BNbycSRAbNsgUU1FF2b8qA-jft-fZB5Nm90qBQdsn0Ss2N2X7r66CvlxEs"/>
+</a>
+<div class="bg-surface-container-low overflow-hidden aspect-square">
+<img class="w-full h-full object-cover" data-alt="A top-down view of a minimalist gold ring presented on a piece of rough-cut natural marble. The contrast between the polished gold and the raw, porous stone creates a modern, artisanal feel. Soft morning light enters from the side, creating a high-key, airy atmosphere consistent with a quiet luxury brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCq5cb7L05zCf3KEGoYAo4AiLIYSj9FIWpXORRdyR_MQaS0CVl01fs73Z8eInLja8RFqoW9NWJmZ1hKVLjxPfFotYGOyRjLk23tiTLOZW3kGK3hzruMPT6AvSYt3mML9KGKjvkYfZom1ya_ItIn3sCv9k5xuN4GjdS-Zik2BLRXBJVhnNBpATjCGevhcDLGv6m2Iw22p10LiQxpFpYKGJY6HSA9JXE8OZmOn4t7CIo719WsHeseVpXb5so8fjxxSdqiK_BVRCCGanc"/>
+</a>
+</div>
+</div>
+</div>
+<!-- Right: Product Information (Floating Feel) -->
+<div class="col-span-1 lg:col-span-5 lg:pl-12">
+<div class="lg:sticky lg:top-32 flex flex-col gap-8">
+<div class="flex flex-col gap-2">
+<nav class="flex gap-2 font-label-sm text-neutral-400 uppercase tracking-widest text-[10px] mb-4">
+<a href="collections.html" class="hover:text-primary transition-colors">Collections</a> <span>/</span> <a href="collections.html" class="hover:text-primary transition-colors">Rings</a> <span>/</span> <span class="text-neutral-900">The Aurelius Band</span>
+</nav>
+<h1 class="font-headline-lg text-primary text-3xl sm:text-5xl">The Aurelius Band</h1>
+<p class="font-headline-md text-secondary italic">$2,450.00</p>
+</div>
+<p class="font-body-lg text-neutral-600 leading-relaxed max-w-md">
+                        A testament to quiet strength. Hand-carved from 18k solid gold, this band features a subtle, organic texture that captures the light with every movement. A signature piece from our Heritage collection.
+                    </p>
+<div class="space-y-6 pt-6 border-t border-neutral-100">
+<!-- Sizing -->
+<div>
+<div class="flex justify-between items-center mb-4">
+<span class="font-label-sm uppercase tracking-widest">Select Size</span>
+<button class="font-label-sm text-neutral-400 hover:text-primary transition-colors border-b border-neutral-200">Size Guide</button>
+</div>
+<div class="flex flex-wrap gap-3">
+<button class="w-12 h-12 border border-neutral-200 flex items-center justify-center font-label-sm hover:border-primary transition-all">5</button>
+<button class="w-12 h-12 border border-neutral-200 flex items-center justify-center font-label-sm hover:border-primary transition-all">6</button>
+<button class="w-12 h-12 border border-primary bg-primary text-white flex items-center justify-center font-label-sm">7</button>
+<button class="w-12 h-12 border border-neutral-200 flex items-center justify-center font-label-sm hover:border-primary transition-all">8</button>
+<button class="w-12 h-12 border border-neutral-200 flex items-center justify-center font-label-sm hover:border-primary transition-all">9</button>
+</div>
+</div>
+<!-- CTA -->
+<div class="flex flex-col gap-3 pt-4">
+<a href="cart.html" class="inline-block w-full text-center bg-secondary-container hover:bg-secondary-fixed text-primary font-label-sm py-5 rounded-full uppercase tracking-widest transition-all duration-300">
+                                Add to Bag
+                            </a>
+<button class="w-full border border-primary text-primary font-label-sm py-5 uppercase tracking-widest hover:bg-primary hover:text-white transition-all duration-300">
+                                Book a Virtual Consultation
+                            </button>
+</div>
+<!-- Product Specs -->
+<div class="pt-8 space-y-4">
+<details class="group border-b border-neutral-100 pb-4" open="">
+<summary class="flex justify-between items-center cursor-pointer list-none">
+<span class="font-label-sm uppercase tracking-widest">Materials &amp; Origin</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="pt-4 font-body-md text-neutral-500 space-y-2">
+<p>• 18k Solid Recycled Gold</p>
+<p>• Certified Conflict-Free Diamonds (Optional)</p>
+<p>• Hand-finished in our London Atelier</p>
+<p>• Weights approx. 14g depending on size</p>
+</div>
+</details>
+<details class="group border-b border-neutral-100 pb-4">
+<summary class="flex justify-between items-center cursor-pointer list-none">
+<span class="font-label-sm uppercase tracking-widest">Shipping &amp; Returns</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="pt-4 font-body-md text-neutral-500">
+<p>Complimentary express shipping on all orders. Returns accepted within 14 days of delivery for a full refund or exchange.</p>
+</div>
+</details>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Details Section -->
+<section class="mt-section-gap">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-gutter items-center">
+<div class="col-span-1 lg:col-span-5">
+<h2 class="font-headline-lg text-4xl mb-6">Artisanal Craftsmanship</h2>
+<p class="font-body-lg text-neutral-600 mb-8 leading-relaxed">Each Aurelius piece is more than jewelry; it's a sculpture for the body. Our master artisans spend hours refining the organic curves of the metal, ensuring that no two pieces are exactly alike. We prioritize longevity and ethical sourcing above all.</p>
+<div class="flex flex-col gap-4">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-amber-600">eco</span>
+<div>
+<h4 class="font-label-sm uppercase text-xs">Sustainably Sourced</h4>
+<p class="text-sm text-neutral-500 mt-1">100% recycled precious metals for a reduced carbon footprint.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-amber-600">handyman</span>
+<div>
+<h4 class="font-label-sm uppercase text-xs">Made to Order</h4>
+<p class="text-sm text-neutral-500 mt-1">Allow 3-4 weeks for our artisans to craft your unique piece.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="col-span-1 lg:col-span-6 lg:col-start-7">
+<div class="relative group">
+<img class="w-full aspect-[16/10] object-cover grayscale opacity-80 group-hover:grayscale-0 transition-all duration-700" data-alt="A black and white photograph showing a close-up of an artisan's hands at a jeweler's workbench. They are carefully polishing a gold ring using traditional hand tools. Dust particles are caught in a shaft of light, adding a sense of atmosphere and history. The image is framed with generous whitespace to maintain the editorial minimalist luxury style of the Aurelius brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwoqfAhLUgI8opOsw_veXlBIRgXgrFe90LvvoCmYBrAH07GTMi0sxBMQlXWTXqW-6Xu7gcrQTzsWFWejWE0G8jTGxN2wN-BeqpXpovQKpQnE0CHeuEgCAkyN5jgIZce-XaS-3W9rS1vhY9K3unpxojwJ-v3ig5hnTFqDWsTXNtGqN5s2qRBwHQrXWy6wXTRvIQdILGJby2ZIKrGp2Vn5jEFX6m3mxLXOCFsueywWCz5Apm-OLA83f9kMN32XVUFXzUJHyCgqKQHNA"/>
+<div class="absolute -bottom-8 -left-8 bg-white p-12 max-w-xs shadow-2xl shadow-black/5 hidden md:block">
+<p class="font-headline-md italic text-xl">"A celebration of the hand that made it."</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Related Products -->
+<section class="mt-section-gap">
+<div class="flex flex-col sm:flex-row sm:justify-between sm:items-end gap-6 mb-12">
+<div>
+<h3 class="font-label-sm uppercase tracking-[0.2em] text-neutral-400 mb-2">Curated Pairing</h3>
+<h2 class="font-headline-lg text-3xl">Complete the Look</h2>
+</div>
+<a class="font-label-sm uppercase tracking-widest border-b border-primary pb-1" href="collections.html">View Collection</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-8 lg:gap-gutter">
+<!-- Product 1 -->
+<a href="product.html" class="flex flex-col gap-4">
+<div class="bg-surface-container-low aspect-square overflow-hidden">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="A pair of minimalist 18k yellow gold hoop earrings displayed on a soft grey linen background. The lighting is clean and bright, highlighting the smooth polished surface of the jewelry. The composition is centered and balanced, following the brand's soft-minimalism visual identity. The image evokes a sense of high-end boutique luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDn9Q3lpD9p0zqh_r-aLOrTwVOe-IGHGABzgUMLtMUApIME4MmOmNkPPaw50H3eiuonWp5zpJIjZQNXJ1fhnXF8GaRqJP4Sdeqenagf_ORhHewOvx6NVzQV-AbQznEgnCADt4wnNpq3M47pRAbhAYYGC4FNanHjp7oTItP_CEr2U62-Eyc8DWxePgrfvYPZQbp0BJiFHIIBcQhdAeMgF_EXFaibZrFdk4-3rj5Tm1Hc1DG4AOsotColENhPdx1mdAkOov72j61t55M"/>
+</div>
+<div class="text-center">
+<h4 class="font-body-md"><a href="product.html" class="hover:text-secondary transition-colors">Arca Hoop Earrings</a></h4>
+<p class="font-label-sm text-secondary uppercase mt-1">$1,800.00</p>
+</div>
+</div>
+<!-- Product 2 -->
+<a href="product.html" class="flex flex-col gap-4">
+<div class="bg-surface-container-low aspect-square overflow-hidden">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="A delicate gold pendant necklace featuring a single small diamond, resting on a white ceramic tray. The photography is minimalist with high-key lighting and a soft neutral color palette. The focus is sharp on the diamond sparkle, while the gold chain blurs softly into the background, creating a feeling of effortless grace and luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPO5p5COW0IxD3LyRkqwZ883g1kkoaK5lUgUUeBsR-dBtb6ILIdNAnQ3mS8pEjtEzXZHYOYJgjR9MvKJwxRBUeYFN2ZxqS5Kt2j3iH05dl-trovELew0oKVKi_0C71wJSzWlZFC96OhNY9sC2lUa1V2vfjxYBsrC_SSsgeVvhXUA-CvBdybDH1rd247aBMa6ihiJIrkc-Nxd8x7Dyo4L2NvqK9n0WD1ysyUzENRVbr6juEtDcZlbTtV4Mhvxx1xHtecuuP27fu__0"/>
+</div>
+<div class="text-center">
+<h4 class="font-body-md"><a href="product.html" class="hover:text-secondary transition-colors">Solitaire Pendant</a></h4>
+<p class="font-label-sm text-secondary uppercase mt-1">$3,200.00</p>
+</div>
+</div>
+<!-- Product 3 -->
+<a href="product.html" class="flex flex-col gap-4">
+<div class="bg-surface-container-low aspect-square overflow-hidden">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="A sculptural gold cuff bracelet displayed in a gallery-style setting with dramatic, low-contrast shadows. The metal has a rich, warm yellow hue and a subtle hammered texture. The image is clean and editorial, emphasizing the artisanal quality and artistic value of the jewelry piece within a modern luxury context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUIzqVP5KPzw2Sk5lXSvaPZ3t0TeW-zudfIO_uMW4T-RFcWqIskxf5SIrdzHyFkotSBR9C--ZIP3c9x6BNS1i8nYEwTFvj-fjuvxH4ql_WRi8hyj-zIol1T6VYKFvhFSDb24CMuytV7oiGy8V1Ud_QamJMUN_lMbpxXJVyNSP0FYSbBsvlEyeoEO44-GCoWUAbD0dsn6AoA-YEMC3D2JoarImvUdUyEKpo6wlg6Pf2fEi1xa7BlXFGoz9niwbHG43JDML6SNV5HV0"/>
+</div>
+<div class="text-center">
+<h4 class="font-body-md"><a href="product.html" class="hover:text-secondary transition-colors">Heritage Cuff</a></h4>
+<p class="font-label-sm text-secondary uppercase mt-1">$4,500.00</p>
+</div>
+</div>
+<!-- Product 4 -->
+<a href="product.html" class="flex flex-col gap-4">
+<div class="bg-surface-container-low aspect-square overflow-hidden">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="A minimalist stack of three thin gold bands on a neutral background. The lighting is diffused and soft, creating a calm and confident mood. The composition focuses on the repetition of forms and the high-quality finish of the 18k gold. The image fits perfectly within a quiet luxury design system that values negative space and refined detail." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNCMXNcf6_NOCrq6jA1nBorz-v0rDAq6ldvA5wb5nRqKtKnvXfR9UPR0BZ-GvCVndNsEdWrem58JRaXTX1vR_kDQnFc7hp25o-qCpZKLfXPYoKVSgflY2piW0lJCfxD0-pa7akGwUSgq4rcVpmNu-rFtqUMeVYhvGtv50uSljPbipTY7e8obB9NiASyx_UnG5YxJ9uO-OpVXCtSIyFlHEXBwI8uJD447JHhPgDBvRNIqq79436aWOw9TCElKJaR0R9hXQ-GOkfNMI"/>
+</div>
+<div class="text-center">
+<h4 class="font-body-md"><a href="product.html" class="hover:text-secondary transition-colors">Unity Ring Set</a></h4>
+<p class="font-label-sm text-secondary uppercase mt-1">$2,100.00</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="w-full py-20 mt-32 border-t border-neutral-100 bg-white flex flex-col items-center gap-8 px-4 sm:px-6 lg:px-8">
+<div class="font-headline-lg tracking-widest text-lg text-black uppercase">AURELIUS</div>
+<div class="flex flex-wrap justify-center gap-6 sm:gap-8 px-2 text-center">
+<a class="font-label-sm text-[10px] tracking-widest uppercase text-neutral-400 hover:text-amber-600 transition-colors" href="404.html">Shipping &amp; Returns</a>
+<a class="font-label-sm text-[10px] tracking-widest uppercase text-neutral-400 hover:text-amber-600 transition-colors" href="404.html">Jewelry Care</a>
+<a class="font-label-sm text-[10px] tracking-widest uppercase text-neutral-400 hover:text-amber-600 transition-colors" href="404.html">Privacy Policy</a>
+<a class="font-label-sm text-[10px] tracking-widest uppercase text-neutral-400 hover:text-amber-600 transition-colors" href="404.html">Contact Us</a>
+</div>
+<div class="mt-8 font-label-sm text-[10px] tracking-widest uppercase text-neutral-400">
+            © 2024 Aurelius Fine Jewelry. Artisanal Craftsmanship.
+        </div>
+</footer>
+</body></html>
